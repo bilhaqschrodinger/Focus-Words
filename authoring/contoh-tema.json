@@ -1,0 +1,95 @@
+{
+  "name": "Langit & Cuaca",
+  "words": [
+    {
+      "english": "sun",
+      "indonesian": "Matahari",
+      "visualCue": "☀️",
+      "exampleSentenceEn": "The sun is bright.",
+      "exampleSentenceId": "Matahari bersinar terang.",
+      "clue": "Aku menghangatkan bumi pada siang hari.",
+      "encouragement": "Pelan-pelan, mulai dengan S."
+    },
+    {
+      "english": "moon",
+      "indonesian": "Bulan",
+      "visualCue": "🌙",
+      "exampleSentenceEn": "I see the moon.",
+      "exampleSentenceId": "Aku melihat bulan.",
+      "clue": "Aku mengitari Bumi dan kadang tampak sabit.",
+      "encouragement": "Ingat, ada dua huruf O."
+    },
+    {
+      "english": "star",
+      "indonesian": "Bintang",
+      "visualCue": "⭐",
+      "exampleSentenceEn": "A star shines.",
+      "exampleSentenceId": "Sebuah bintang bersinar.",
+      "clue": "Aku tampak berkelip di langit malam.",
+      "encouragement": "Coba susun S lalu T."
+    },
+    {
+      "english": "cloud",
+      "indonesian": "Awan",
+      "visualCue": "☁️",
+      "exampleSentenceEn": "The cloud is white.",
+      "exampleSentenceId": "Awan itu putih.",
+      "clue": "Aku melayang di langit dan bisa membawa hujan.",
+      "encouragement": "Setelah C, coba huruf L."
+    },
+    {
+      "english": "rain",
+      "indonesian": "Hujan",
+      "visualCue": "🌧️",
+      "exampleSentenceEn": "Rain falls.",
+      "exampleSentenceId": "Hujan turun.",
+      "clue": "Tetes airku jatuh dari langit.",
+      "encouragement": "Coba mulai dengan R, lalu A."
+    },
+    {
+      "english": "snow",
+      "indonesian": "Salju",
+      "visualCue": "❄️",
+      "exampleSentenceEn": "Snow is white.",
+      "exampleSentenceId": "Salju berwarna putih.",
+      "clue": "Aku turun sebagai serpihan es putih.",
+      "encouragement": "Ingat, huruf akhirnya W."
+    },
+    {
+      "english": "wind",
+      "indonesian": "Angin",
+      "visualCue": "🌬️",
+      "exampleSentenceEn": "I feel the wind.",
+      "exampleSentenceId": "Aku merasakan angin.",
+      "clue": "Aku menggerakkan daun tanpa terlihat.",
+      "encouragement": "Coba W dulu, lalu I."
+    },
+    {
+      "english": "fog",
+      "indonesian": "Kabut",
+      "visualCue": "🌫️",
+      "exampleSentenceEn": "The fog is thick.",
+      "exampleSentenceId": "Kabut itu tebal.",
+      "clue": "Aku mirip awan di dekat tanah.",
+      "encouragement": "Awali dengan F. Kamu bisa!"
+    },
+    {
+      "english": "storm",
+      "indonesian": "Badai",
+      "visualCue": "⛈️",
+      "exampleSentenceEn": "The storm ends.",
+      "exampleSentenceId": "Badai berakhir.",
+      "clue": "Aku membawa hujan lebat dan angin kencang.",
+      "encouragement": "Setelah S, pilih T."
+    },
+    {
+      "english": "comet",
+      "indonesian": "Komet",
+      "visualCue": "☄️",
+      "exampleSentenceEn": "A comet has a tail.",
+      "exampleSentenceId": "Komet punya ekor.",
+      "clue": "Aku melintasi angkasa dengan ekor bercahaya.",
+      "encouragement": "Setelah C, cari huruf O."
+    }
+  ]
+}

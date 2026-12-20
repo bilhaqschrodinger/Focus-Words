@@ -1,0 +1,8 @@
+node_modules/
+.next/
+work/
+outputs/
+*.tsbuildinfo
+.env*
+draft-*.json
+next-env.d.ts

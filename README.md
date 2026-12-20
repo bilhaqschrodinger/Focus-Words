@@ -1,6 +1,6 @@
 # FocusWords 3D Interaktif
 
-Permainan kosakata Inggris untuk anak penutur bahasa Indonesia usia 6-12 tahun. Bisa dimainkan sendiri atau bersama orang tua dan guru. FocusWords adalah alat bantu belajar. Aplikasi ini tidak mendiagnosis atau mengobati ADHD.
+Permainan kosakata Inggris untuk anak penutur bahasa Indonesia usia 6–12 tahun. Bisa dimainkan sendiri atau bersama orang tua dan guru. FocusWords adalah alat bantu belajar. Aplikasi ini tidak mendiagnosis atau mengobati ADHD.
 
 ## Mainan 3D interaktif
 
@@ -29,7 +29,7 @@ Progres dan pengaturan tersimpan di localStorage browser. Dukungan penyimpanan u
 
 ## Aturan belajar
 
-- Ada tiga tahap dengan tiga atau lima kata unik. Durasi 3-5 menit adalah perkiraan. Anak bebas mengatur tempo dan berhenti tanpa hitung mundur.
+- Ada tiga tahap dengan tiga atau lima kata unik. Durasi 3–5 menit adalah perkiraan. Anak bebas mengatur tempo dan berhenti tanpa hitung mundur.
 - Setiap jawaban arti atau ejaan yang selesai menghasilkan satu bintang, termasuk latihan ulang. Tidak ada pengurangan bintang. Kata dengan lima atau enam huruf mendapat huruf pertama secara otomatis.
 - Kesalahan pertama memicu pelafalan lambat jika audio otomatis aktif. Kesalahan kedua memunculkan petunjuk. Pada pilihan arti, dua kartu salah membuat satu jawaban tersisa sehingga sorotan langsung muncul. Pada ejaan, bantuan menyorot huruf yang benar setelah kesalahan ketiga.
 - Setelah jawaban diperbaiki, kemunculan ulang pertama dijadwalkan sesudah dua kartu lain. Jika tahap berikutnya sudah menempatkan kata itu pada posisi tersebut, kartu tersebut digunakan. Di ujung sesi, sistem menyisipkan latihan arti yang lebih mudah. Setiap kata hanya dapat memicu satu pengulangan tambahan per sesi.
@@ -58,7 +58,7 @@ Untuk membuat ulang berkas mandiri, jalankan `npm run portable`. Hasilnya ada di
 
 ## Menyiapkan materi tambahan
 
-Di **Pengaturan  Untuk pendamping  Impor tema**, pilih `authoring/contoh-tema.json` untuk mencoba sepuluh kata tentang langit dan cuaca. Periksa contoh, petunjuk, dan terjemahan, lalu tekan **Setujui dan gunakan**. Satu tema tambahan dapat aktif. Audio kata impor menggunakan suara Inggris di perangkat dan mungkin memerlukan jaringan jika suara lokal belum terpasang. Tiga puluh kata bawaan memiliki rekaman lokal cadangan. Pengaturan pelafalan otomatis tidak mematikan tombol putar manual.
+Di **Pengaturan → Untuk pendamping → Impor tema**, pilih `authoring/contoh-tema.json` untuk mencoba sepuluh kata tentang langit dan cuaca. Periksa contoh, petunjuk, dan terjemahan, lalu tekan **Setujui dan gunakan**. Satu tema tambahan dapat aktif. Audio kata impor menggunakan suara Inggris di perangkat dan mungkin memerlukan jaringan jika suara lokal belum terpasang. Tiga puluh kata bawaan memiliki rekaman lokal cadangan. Pengaturan pelafalan otomatis tidak mematikan tombol putar manual.
 
 ### Alat editorial opsional untuk profesional dewasa
 
