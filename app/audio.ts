@@ -19,18 +19,24 @@ export function speak(text:string,rate:number,builtin:boolean){
  function native(){
    if(ticket!==generation||!window.speechSynthesis)return
    const speech=new SpeechSynthesisUtterance(text)
-   speech.lang="en-US";speech.rate=rate
-   const local=window.speechSynthesis.getVoices().find(v=>v.localService&&v.lang==="en-US")
+   speech.lang="en-US";speech.rate=rate;speech.pitch=1.36
+   const local=window.speechSynthesis.getVoices().find(v=>v.localService&&/^en[-_]/i.test(v.lang)&&/zira|samantha|hazel|victoria|karen|serena|aria|jenny|ava|susan|salli|female/i.test(v.name))
    if(local)speech.voice=local
    window.speechSynthesis.speak(speech)
  }
- const local=window.speechSynthesis?.getVoices().find(v=>v.localService&&v.lang==="en-US")
- if(builtin&&!local){
-   player=new Audio(window.focusVoices?.[text]??"/voice/"+text+".mp3")
+ if(!builtin){native();return}
+ const play=(url:string,fail:()=>void)=>{
+   if(ticket!==generation)return
+   player=new Audio(url)
+   player.preservesPitch=true
    player.playbackRate=rate
-   void player.play().catch(native)
- }else native()
+   void player.play().catch(fail)
+ }
+ play(window.focusVoices?.[text]??"/piko/"+text+".wav",()=>{
+   if(!text.startsWith("say-")&&!text.startsWith("band-")&&!text.startsWith("cafe-")&&!text.startsWith("rail-"))native()
+ })
 }
+export function musicContext(){unlock();return context}
 export function chime(){
  if(!context)return
  const ctx=context

@@ -18,4 +18,4 @@ export interface SessionCard {
  review?:boolean
 }
 export type Pack={id:string; name:string; subtitle:string; words:VocabWord[]}
-export type Profile={stars:number; settings:AdhdSettings; progress:Record<string,WordProgress>; days:string[]; custom?:Pack; theme:string}
+export type Profile={rail?:import("./rail/network").Rail;cafe?:import("./cafe/orders").CafeState;concert?:import("./concert/session").Session;concertAwarded?:boolean;flight?:import("./sky/flight").Flight;otherStory?:import("./episode").Bookmark;story?:import("./episode").Bookmark; stars:number; settings:AdhdSettings; progress:Record<string,WordProgress>; days:string[]; custom?:Pack; theme:string}

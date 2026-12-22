@@ -1,12 +1,13 @@
 import {useEffect,useRef,useState} from "react"
-import {X,Check,Upload,ChartNoAxesColumn,Settings,House} from "lucide-react"
+import {ShieldCheck,X,Check,Upload,ChartNoAxesColumn,Settings,House} from "lucide-react"
 import {useProfile} from "./repository"
+import {AndroidGuide} from "./AndroidGuide"
 import {streak} from "./srsEngine"
 import {readPack} from "./validate"
 import type {AdhdSettings,Pack} from "./models"
 export type View="stats"|"settings"|"leave"|null
-type Props={view:NonNullable<View>;playing:boolean;close:()=>void;leave:()=>void}
-export function Panel({view,playing,close,leave}:Props){
+type Props={active:boolean;parents:()=>void;view:NonNullable<View>;playing:boolean;close:()=>void;leave:()=>void}
+export function Panel({view,playing,close,leave,active,parents}:Props){
  const dialog=useRef<HTMLDialogElement>(null)
  const input=useRef<HTMLInputElement>(null)
  const {data,update}=useProfile()
@@ -39,14 +40,16 @@ export function Panel({view,playing,close,leave}:Props){
  <div className="panel-title"><Icon/><h2 id="panel-title">{view==="settings"?"Pengaturan":view==="stats"?"Ringkasan belajar":"Kembali ke beranda?"}</h2>
  <button className="icon" aria-label="Tutup" onClick={close}><X/></button></div>
  {view==="settings"?<>
+ {(active||!playing)&&<button className="family-row" onClick={parents}><ShieldCheck size={23}/><span>Mode Orang Tua<small>{active?"Akhiri sesi dengan PIN":"Atur waktu belajar dan PIN"}</small></span></button>}
+ {!playing&&!active&&<AndroidGuide/>}
  {toggle("antiImpulsivityLock","Jeda anti-asal-klik","Tunggu 1 detik sebelum menjawab")}
  {toggle("speech","Pelafalan otomatis","Dengarkan setiap kata baru")}
  <div className="row">Kecepatan suara<div className="segments">{([.75,1] as const).map(rate=><button key={rate} aria-pressed={s.speechRate===rate} onClick={()=>set({speechRate:rate})}>{rate===1?"Normal":"Lambat"}</button>)}</div></div>
- {toggle("depth","Tampilan 3D","Putar dan tarik mainan di tema bawaan")}
+ {toggle("depth","Tampilan 3D","Jelajahi cerita 3D serta putar dan tarik mainan")}
  {toggle("lowStimulationMode","Mode Tenang","Tanpa gerakan ekstra dan bunyi bintang")}
  {toggle("soundEffectsEnabled","Efek suara","Bunyi lembut saat jawaban benar")}
  <div className="row"><span>Jumlah kata{playing&&<small>Untuk sesi berikutnya</small>}</span><div className="segments">{([3,5] as const).map(n=><button key={n} aria-pressed={s.wordsPerSession===n} onClick={()=>set({wordsPerSession:n})}>{n} Kata</button>)}</div></div>
- {!playing&&<details><summary>Untuk pendamping · Impor tema</summary>
+ {!playing&&!active&&<details><summary>Untuk pendamping · Impor tema</summary>
  <p>Gunakan paket JSON dari penyusun materi. Tinjau isinya sebelum bermain. Tema baru akan mengganti tema impor sebelumnya.</p>
  <input hidden type="file" ref={input} accept=".json,application/json" onChange={e=>{void inspect(e.target.files?.[0]);e.target.value=""}}/>
  <button className="quiet" onClick={()=>input.current?.click()}><Upload size={19}/>Pilih berkas</button>
